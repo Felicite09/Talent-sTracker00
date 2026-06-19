@@ -1,0 +1,198 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.ecran{
+    width:100vw;
+    height:100dvh;
+    position:absolute;
+}
+
+.hidden{
+    display:none !important;
+}
+
+/*STYLE ECRAN COMMENCER*/
+#commencer{
+    font-family: "Paytone One", sans-serif;
+    color: #fff;
+    background-image: url("bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+h1{
+    margin:10%;
+}
+
+#btn1{
+    opacity:80%;
+    align-self: center;
+    position:relative;
+    bottom:10%;
+    min-width:60px;
+}
+
+/*STYLE ECRAN NOM UTILISATEUR*/
+
+#nom-utilisateur{
+    background-image: url("bg1.png"), url("bg2.png");
+    background-position: top center, bottom center;
+    background-size:contain;
+    background-repeat: no-repeat;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#id1{
+    width:80%;
+    height:55%;
+    padding-top: 20%;
+    display:flex;
+    flex-direction: column;
+    gap: 5rem;
+    align-items: center;
+}
+
+.identification{
+}
+
+.validation{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.input{
+    width:50%;
+}
+
+.btn{
+    align-self: flex-end;
+    margin-right: 10%;
+}
+
+
+/*STYLE ECRAN CHOIX INSTRUMENT*/
+
+#choix-instrument{
+    background-image: url("bg1.png"), url("bg2.png");
+    background-position: top center, bottom center;
+    background-size:contain;
+    background-repeat: no-repeat;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#id2{
+    width:100%;
+    height:55%;
+    padding-top: 20%;
+    display:flex;
+    flex-direction: column;
+    gap: 5rem;
+    align-items: center;
+}
+
+.choix-instru{
+    width:80%;
+    height:30%;
+    display: flex;
+    justify-content: center;
+    gap:2rem;
+}
+
+.btn1:hover{
+    background-color: rgb(115, 115, 119);
+}
+
+.btn1{
+    width:40%;
+    height:60%;
+    border-radius: 20px;
+}
+
+/*STYLE REMINDER*/
+
+#reminder{
+    background-image: url("bg1.png"), url("bg2.png");
+    background-position: top center, bottom center;
+    background-size:contain;
+    background-repeat: no-repeat;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#id3{
+    background-color:blueviolet ;
+    width:90%;
+    height:40%;
+    display:flex;
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+}
+
+.identification{
+    background-color: aqua;
+    margin-top:1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.choix-jour{
+    background-color:green ;
+    width:100%;
+    height:50%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:0.5rem;
+}
+
+.btn2{
+    width:30%;
+    height:20%;
+    border-radius: 20px;
+}
+
+
+/*STYLE TIME REMINDER*/
+
+#time-reminder{
+    background-image: url("bg1.png"), url("bg2.png");
+    background-position: top center, bottom center;
+    background-size:contain;
+    background-repeat: no-repeat;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.choix-heure{
+    background-color:green ;
+    width:100%;
+    height:50%;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    gap:0.5rem;
+}
